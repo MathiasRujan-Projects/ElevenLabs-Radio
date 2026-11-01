@@ -1,0 +1,147 @@
+{
+  "status": "ready",
+  "segments": [
+    {
+      "kind": "template",
+      "request": "FUEL_LAPS_LEFT",
+      "status": "assembled",
+      "display_text": "We have fuel for 12 more laps.",
+      "spoken_text": "We have fuel for twelve more laps.",
+      "units": [
+        "P_FUEL_FOR",
+        "N_FUEL_LAPS_012"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_FUEL_FOR.mp3",
+        "FRAGMENTS/NUM/N_FUEL_LAPS_012.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "laps": {
+          "quantity": "fuel_laps_left",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "12.8",
+          "spoken": "12"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "FUEL_MARGIN",
+      "status": "assembled",
+      "display_text": "Fuel margin is plus 0.3 laps.",
+      "spoken_text": "Fuel margin is plus zero point three laps.",
+      "units": [
+        "P_FUEL_MARGIN_PLUS",
+        "N_FUEL_PLUS_0_3"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_FUEL_MARGIN_PLUS.mp3",
+        "FRAGMENTS/NUM/N_FUEL_PLUS_0_3.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "margin": {
+          "quantity": "fuel_margin_laps",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "0.38",
+          "spoken": "0.3"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "FUEL_MARGIN",
+      "status": "assembled",
+      "display_text": "We are 0.5 laps short on fuel.",
+      "spoken_text": "We are zero point five laps short on fuel.",
+      "units": [
+        "P_WE_ARE",
+        "N_FUEL_SHORT_0_5"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_WE_ARE.mp3",
+        "FRAGMENTS/NUM/N_FUEL_SHORT_0_5.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "margin": {
+          "quantity": "fuel_margin_laps",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "-0.41",
+          "spoken": "-0.5"
+        }
+      }
+    }
+  ],
+  "dynamic_requests": [],
+  "duration_s": 10.23,
+  "speech_gain_db": 5.38,
+  "peak_limited": false,
+  "boundaries_s": {
+    "opening": [
+      0.0,
+      0.64
+    ],
+    "speech": [
+      0.72,
+      9.6
+    ],
+    "closing": [
+      9.72,
+      10.23
+    ]
+  },
+  "joins": [
+    {
+      "left": "P_FUEL_FOR",
+      "right": "N_FUEL_LAPS_012",
+      "transition": "gap",
+      "level_jump_db": 11.01,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +11.0 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_FUEL_MARGIN_PLUS",
+      "right": "N_FUEL_PLUS_0_3",
+      "transition": "gap",
+      "level_jump_db": 5.04,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_WE_ARE",
+      "right": "N_FUEL_SHORT_0_5",
+      "transition": "gap",
+      "level_jump_db": 12.85,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +12.9 dB across the join"
+      ],
+      "verdict": "review"
+    }
+  ],
+  "clip_flags": {},
+  "needs_review": true,
+  "preview_values": true,
+  "audio_file": "FUEL_LAPS_LEFT_laps=12.8__FUEL_MARGIN_margin=0.38__FUEL_MARGIN_margin=-0.41.mp3"
+}

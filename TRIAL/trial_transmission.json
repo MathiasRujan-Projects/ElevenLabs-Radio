@@ -1,0 +1,172 @@
+{
+  "status": "ready",
+  "segments": [
+    {
+      "kind": "template",
+      "request": "GAP_AHEAD",
+      "status": "assembled",
+      "display_text": "Gap ahead is 2.4 seconds.",
+      "spoken_text": "Gap ahead is two point four seconds.",
+      "units": [
+        "P_GAP_AHEAD_IS",
+        "N_SEC_2_4"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_GAP_AHEAD_IS.mp3",
+        "FRAGMENTS/NUM/N_SEC_2_4.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "gap": {
+          "quantity": "gap_ahead",
+          "unit": "s",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "2.4",
+          "spoken": "2.4"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "PACE_GAIN_RATE",
+      "status": "assembled",
+      "display_text": "You're gaining three tenths per lap.",
+      "spoken_text": "You're gaining three tenths per lap.",
+      "units": [
+        "P_YOURE_GAINING",
+        "N_TENTHS_LAP_3"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_YOURE_GAINING.mp3",
+        "FRAGMENTS/NUM/N_TENTHS_LAP_3.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "rate": {
+          "quantity": "time_gained_per_lap",
+          "unit": "s/lap",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "0.3",
+          "spoken": "0.3"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "TYRE_WEAR",
+      "status": "assembled",
+      "display_text": "Tyre wear is 48 percent.",
+      "spoken_text": "Tyre wear is forty-eight percent.",
+      "units": [
+        "P_TYRE_WEAR_IS",
+        "N_PCT_048"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_TYRE_WEAR_IS.mp3",
+        "FRAGMENTS/NUM/N_PCT_048.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "wear": {
+          "quantity": "tyre_wear",
+          "unit": "percent",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "48",
+          "spoken": "48"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "LAPS_REMAINING",
+      "status": "assembled",
+      "display_text": "Five laps remaining.",
+      "spoken_text": "Five laps remaining.",
+      "units": [
+        "N_LAPS_REM_005"
+      ],
+      "files": [
+        "FRAGMENTS/NUM/N_LAPS_REM_005.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "laps": {
+          "quantity": "laps_remaining",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "5",
+          "spoken": "5"
+        }
+      }
+    }
+  ],
+  "dynamic_requests": [],
+  "duration_s": 10.88,
+  "speech_gain_db": 5.9,
+  "peak_limited": false,
+  "boundaries_s": {
+    "opening": [
+      0.0,
+      0.64
+    ],
+    "speech": [
+      0.72,
+      10.25
+    ],
+    "closing": [
+      10.37,
+      10.88
+    ]
+  },
+  "joins": [
+    {
+      "left": "P_GAP_AHEAD_IS",
+      "right": "N_SEC_2_4",
+      "transition": "gap",
+      "level_jump_db": 15.04,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +15.0 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_YOURE_GAINING",
+      "right": "N_TENTHS_LAP_3",
+      "transition": "gap",
+      "level_jump_db": 4.39,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_TYRE_WEAR_IS",
+      "right": "N_PCT_048",
+      "transition": "gap",
+      "level_jump_db": -6.32,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    }
+  ],
+  "clip_flags": {},
+  "needs_review": true,
+  "preview_values": true,
+  "audio_file": "GAP_AHEAD_gap=2.4__PACE_GAIN_RATE_rate=0.3__TYRE_WEAR_wear=48__LAPS_REMAINING_laps=5.mp3"
+}

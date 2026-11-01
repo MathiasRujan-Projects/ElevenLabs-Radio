@@ -1,0 +1,452 @@
+{
+  "status": "ready",
+  "segments": [
+    {
+      "kind": "message",
+      "request": "COMMS_001",
+      "status": "prerecorded",
+      "display_text": "Copy that.",
+      "spoken_text": "Copy that.",
+      "units": [
+        "COMMS_001"
+      ],
+      "files": [
+        "COMMS/COMMS_001.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {}
+    },
+    {
+      "kind": "template",
+      "request": "LAPS_REMAINING",
+      "status": "assembled",
+      "display_text": "38 laps remaining.",
+      "spoken_text": "Thirty-eight laps remaining.",
+      "units": [
+        "N_LAPS_REM_038"
+      ],
+      "files": [
+        "FRAGMENTS/NUM/N_LAPS_REM_038.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "laps": {
+          "quantity": "laps_remaining",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "38",
+          "spoken": "38"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "GAP_AHEAD",
+      "status": "assembled",
+      "display_text": "Gap ahead is 1.4 seconds.",
+      "spoken_text": "Gap ahead is one point four seconds.",
+      "units": [
+        "P_GAP_AHEAD_IS",
+        "N_SEC_1_4"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_GAP_AHEAD_IS.mp3",
+        "FRAGMENTS/NUM/N_SEC_1_4.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "gap": {
+          "quantity": "gap_ahead",
+          "unit": "s",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "1.4",
+          "spoken": "1.4"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "GAP_BEHIND",
+      "status": "assembled",
+      "display_text": "Gap behind is 2.1 seconds.",
+      "spoken_text": "Gap behind is two point one seconds.",
+      "units": [
+        "P_GAP_BEHIND_IS",
+        "N_SEC_2_1"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_GAP_BEHIND_IS.mp3",
+        "FRAGMENTS/NUM/N_SEC_2_1.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "gap": {
+          "quantity": "gap_behind",
+          "unit": "s",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "2.1",
+          "spoken": "2.1"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "PACE_GAIN_RATE",
+      "status": "assembled",
+      "display_text": "You're gaining three tenths per lap.",
+      "spoken_text": "You're gaining three tenths per lap.",
+      "units": [
+        "P_YOURE_GAINING",
+        "N_TENTHS_LAP_3"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_YOURE_GAINING.mp3",
+        "FRAGMENTS/NUM/N_TENTHS_LAP_3.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "rate": {
+          "quantity": "time_gained_per_lap",
+          "unit": "s/lap",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "0.3",
+          "spoken": "0.3"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "GAINED_OVER_LAPS",
+      "status": "assembled",
+      "display_text": "Over the last five laps, you've gained 2.1 seconds.",
+      "spoken_text": "Over the last five laps, you've gained two point one seconds.",
+      "units": [
+        "N_WINDOW_005",
+        "P_YOUVE_GAINED_AFTER",
+        "N_SEC_2_1"
+      ],
+      "files": [
+        "FRAGMENTS/NUM/N_WINDOW_005.mp3",
+        "FRAGMENTS/PHRASE/P_YOUVE_GAINED_AFTER.mp3",
+        "FRAGMENTS/NUM/N_SEC_2_1.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "time": {
+          "quantity": "time_gained_over_window",
+          "unit": "s",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "2.1",
+          "spoken": "2.1"
+        },
+        "laps": {
+          "quantity": "window_laps",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "5",
+          "spoken": "5"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "TYRE_WEAR",
+      "status": "assembled",
+      "display_text": "Tyre wear is 41 percent.",
+      "spoken_text": "Tyre wear is forty-one percent.",
+      "units": [
+        "P_TYRE_WEAR_IS",
+        "N_PCT_041"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_TYRE_WEAR_IS.mp3",
+        "FRAGMENTS/NUM/N_PCT_041.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "wear": {
+          "quantity": "tyre_wear",
+          "unit": "percent",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "41",
+          "spoken": "41"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "FUEL_LAPS_LEFT",
+      "status": "assembled",
+      "display_text": "We have fuel for 39 more laps.",
+      "spoken_text": "We have fuel for thirty-nine more laps.",
+      "units": [
+        "P_FUEL_FOR",
+        "N_FUEL_LAPS_039"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_FUEL_FOR.mp3",
+        "FRAGMENTS/NUM/N_FUEL_LAPS_039.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "laps": {
+          "quantity": "fuel_laps_left",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "39.6",
+          "spoken": "39"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "FUEL_MARGIN",
+      "status": "assembled",
+      "display_text": "Fuel margin is plus 1.2 laps.",
+      "spoken_text": "Fuel margin is plus one point two laps.",
+      "units": [
+        "P_FUEL_MARGIN_PLUS",
+        "N_FUEL_PLUS_1_2"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_FUEL_MARGIN_PLUS.mp3",
+        "FRAGMENTS/NUM/N_FUEL_PLUS_1_2.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "margin": {
+          "quantity": "fuel_margin_laps",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "1.2",
+          "spoken": "1.2"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "PIT_WINDOW_OPENS",
+      "status": "assembled",
+      "display_text": "Pit window opens on lap 23.",
+      "spoken_text": "Pit window opens on lap twenty-three.",
+      "units": [
+        "P_PIT_WINDOW_OPENS_ON_LAP",
+        "N_INT_023_END"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_PIT_WINDOW_OPENS_ON_LAP.mp3",
+        "FRAGMENTS/NUM/N_INT_023_END.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "lap": {
+          "quantity": "pit_window_open_lap",
+          "unit": "lap",
+          "source": "preview",
+          "reference": "lap 15 simulation",
+          "measured": "23",
+          "spoken": "23"
+        }
+      }
+    },
+    {
+      "kind": "message",
+      "request": "STRAT_001",
+      "status": "prerecorded",
+      "display_text": "We are staying on plan A.",
+      "spoken_text": "We are staying on plan A.",
+      "units": [
+        "STRAT_001"
+      ],
+      "files": [
+        "STRAT/STRAT_001.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {}
+    }
+  ],
+  "dynamic_requests": [],
+  "duration_s": 30.17,
+  "speech_gain_db": 4.25,
+  "peak_limited": true,
+  "boundaries_s": {
+    "opening": [
+      0.0,
+      0.64
+    ],
+    "speech": [
+      0.72,
+      29.54
+    ],
+    "closing": [
+      29.66,
+      30.17
+    ]
+  },
+  "joins": [
+    {
+      "left": "P_GAP_AHEAD_IS",
+      "right": "N_SEC_1_4",
+      "transition": "gap",
+      "level_jump_db": 11.69,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +11.7 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_GAP_BEHIND_IS",
+      "right": "N_SEC_2_1",
+      "transition": "gap",
+      "level_jump_db": 10.39,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +10.4 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_YOURE_GAINING",
+      "right": "N_TENTHS_LAP_3",
+      "transition": "gap",
+      "level_jump_db": 4.39,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "N_WINDOW_005",
+      "right": "P_YOUVE_GAINED_AFTER",
+      "transition": "gap",
+      "level_jump_db": 5.65,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_YOUVE_GAINED_AFTER",
+      "right": "N_SEC_2_1",
+      "transition": "gap",
+      "level_jump_db": 19.09,
+      "pitch_jump_semitones": 2.41,
+      "flags": [
+        "loudness changes by +19.1 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_TYRE_WEAR_IS",
+      "right": "N_PCT_041",
+      "transition": "gap",
+      "level_jump_db": -7.18,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_FUEL_FOR",
+      "right": "N_FUEL_LAPS_039",
+      "transition": "gap",
+      "level_jump_db": -2.7,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_FUEL_MARGIN_PLUS",
+      "right": "N_FUEL_PLUS_1_2",
+      "transition": "gap",
+      "level_jump_db": 11.22,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +11.2 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_PIT_WINDOW_OPENS_ON_LAP",
+      "right": "N_INT_023_END",
+      "transition": "gap",
+      "level_jump_db": 16.58,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +16.6 dB across the join"
+      ],
+      "verdict": "review"
+    }
+  ],
+  "clip_flags": {},
+  "needs_review": true,
+  "audio_file": "trial_lap15_update.mp3",
+  "driver_question": "Give me a race update.",
+  "simulated_lap": 15,
+  "total_laps": 53,
+  "snapshot": {
+    "laps_remaining": 38,
+    "gap_ahead_s": 1.4,
+    "gap_behind_s": 2.1,
+    "time_gained_per_lap_s": 0.3,
+    "time_gained_over_last_5_laps_s": 2.1,
+    "tyre_wear_percent": 41,
+    "fuel_laps_left": 39.6,
+    "fuel_margin_laps": 1.2,
+    "pit_window_open_lap": 23,
+    "strategy": "plan A"
+  },
+  "heard_and_shown": [
+    "Copy that.",
+    "38 laps remaining.",
+    "Gap ahead is 1.4 seconds.",
+    "Gap behind is 2.1 seconds.",
+    "You're gaining three tenths per lap.",
+    "Over the last five laps, you've gained 2.1 seconds.",
+    "Tyre wear is 41 percent.",
+    "We have fuel for 39 more laps.",
+    "Fuel margin is plus 1.2 laps.",
+    "Pit window opens on lap 23.",
+    "We are staying on plan A."
+  ]
+}

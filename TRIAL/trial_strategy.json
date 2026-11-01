@@ -1,0 +1,168 @@
+{
+  "status": "ready",
+  "segments": [
+    {
+      "kind": "template",
+      "request": "GAINED_OVER_LAPS",
+      "status": "assembled",
+      "display_text": "Over the last five laps, you've gained 3.5 seconds.",
+      "spoken_text": "Over the last five laps, you've gained three point five seconds.",
+      "units": [
+        "N_WINDOW_005",
+        "P_YOUVE_GAINED_AFTER",
+        "N_SEC_3_5"
+      ],
+      "files": [
+        "FRAGMENTS/NUM/N_WINDOW_005.mp3",
+        "FRAGMENTS/PHRASE/P_YOUVE_GAINED_AFTER.mp3",
+        "FRAGMENTS/NUM/N_SEC_3_5.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "time": {
+          "quantity": "time_gained_over_window",
+          "unit": "s",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "3.5",
+          "spoken": "3.5"
+        },
+        "laps": {
+          "quantity": "window_laps",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "5",
+          "spoken": "5"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "FUEL_REMAINING",
+      "status": "assembled",
+      "display_text": "Fuel remaining is 2.8 kilograms.",
+      "spoken_text": "Fuel remaining is two point eight kilograms.",
+      "units": [
+        "P_FUEL_REMAINING_IS",
+        "N_KG_2_8"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_FUEL_REMAINING_IS.mp3",
+        "FRAGMENTS/NUM/N_KG_2_8.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "fuel": {
+          "quantity": "fuel_remaining",
+          "unit": "kg",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "2.8",
+          "spoken": "2.8"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "PIT_WINDOW_OPENS",
+      "status": "assembled",
+      "display_text": "Pit window opens on lap 23.",
+      "spoken_text": "Pit window opens on lap twenty-three.",
+      "units": [
+        "P_PIT_WINDOW_OPENS_ON_LAP",
+        "N_INT_023_END"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_PIT_WINDOW_OPENS_ON_LAP.mp3",
+        "FRAGMENTS/NUM/N_INT_023_END.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "lap": {
+          "quantity": "pit_window_open_lap",
+          "unit": "lap",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "23",
+          "spoken": "23"
+        }
+      }
+    }
+  ],
+  "dynamic_requests": [],
+  "duration_s": 11.15,
+  "speech_gain_db": 4.74,
+  "peak_limited": false,
+  "boundaries_s": {
+    "opening": [
+      0.0,
+      0.64
+    ],
+    "speech": [
+      0.72,
+      10.52
+    ],
+    "closing": [
+      10.64,
+      11.15
+    ]
+  },
+  "joins": [
+    {
+      "left": "N_WINDOW_005",
+      "right": "P_YOUVE_GAINED_AFTER",
+      "transition": "gap",
+      "level_jump_db": 5.65,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_YOUVE_GAINED_AFTER",
+      "right": "N_SEC_3_5",
+      "transition": "gap",
+      "level_jump_db": 11.25,
+      "pitch_jump_semitones": 1.6,
+      "flags": [
+        "loudness changes by +11.3 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_FUEL_REMAINING_IS",
+      "right": "N_KG_2_8",
+      "transition": "gap",
+      "level_jump_db": 18.68,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +18.7 dB across the join"
+      ],
+      "verdict": "review"
+    },
+    {
+      "left": "P_PIT_WINDOW_OPENS_ON_LAP",
+      "right": "N_INT_023_END",
+      "transition": "gap",
+      "level_jump_db": 16.58,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +16.6 dB across the join"
+      ],
+      "verdict": "review"
+    }
+  ],
+  "clip_flags": {},
+  "needs_review": true,
+  "preview_values": true,
+  "audio_file": "GAINED_OVER_LAPS_time=3.5_laps=5__FUEL_REMAINING_fuel=2.8__PIT_WINDOW_OPENS_lap=23.mp3"
+}

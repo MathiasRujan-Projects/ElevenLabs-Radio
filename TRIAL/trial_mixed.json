@@ -1,0 +1,125 @@
+{
+  "status": "ready",
+  "segments": [
+    {
+      "kind": "message",
+      "request": "PIT_002",
+      "status": "prerecorded",
+      "display_text": "Box this lap. Box, box.",
+      "spoken_text": "Box this lap. Box, box.",
+      "units": [
+        "PIT_002"
+      ],
+      "files": [
+        "PIT/PIT_002.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {}
+    },
+    {
+      "kind": "template",
+      "request": "GAP_BEHIND",
+      "status": "assembled",
+      "display_text": "Gap behind is 0.8 seconds.",
+      "spoken_text": "Gap behind is zero point eight seconds.",
+      "units": [
+        "P_GAP_BEHIND_IS",
+        "N_SEC_0_8"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_GAP_BEHIND_IS.mp3",
+        "FRAGMENTS/NUM/N_SEC_0_8.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "gap": {
+          "quantity": "gap_behind",
+          "unit": "s",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "0.8",
+          "spoken": "0.8"
+        }
+      }
+    },
+    {
+      "kind": "template",
+      "request": "FUEL_REMAINING",
+      "status": "assembled",
+      "display_text": "Fuel remaining is 51 kilograms.",
+      "spoken_text": "Fuel remaining is fifty-one kilograms.",
+      "units": [
+        "P_FUEL_REMAINING_IS",
+        "N_KG_051"
+      ],
+      "files": [
+        "FRAGMENTS/PHRASE/P_FUEL_REMAINING_IS.mp3",
+        "FRAGMENTS/NUM/N_KG_051.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "fuel": {
+          "quantity": "fuel_remaining",
+          "unit": "kg",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "51",
+          "spoken": "51"
+        }
+      }
+    }
+  ],
+  "dynamic_requests": [],
+  "duration_s": 10.16,
+  "speech_gain_db": 3.13,
+  "peak_limited": true,
+  "boundaries_s": {
+    "opening": [
+      0.0,
+      0.64
+    ],
+    "speech": [
+      0.72,
+      9.53
+    ],
+    "closing": [
+      9.65,
+      10.16
+    ]
+  },
+  "joins": [
+    {
+      "left": "P_GAP_BEHIND_IS",
+      "right": "N_SEC_0_8",
+      "transition": "gap",
+      "level_jump_db": 8.29,
+      "pitch_jump_semitones": null,
+      "flags": [],
+      "verdict": "ok"
+    },
+    {
+      "left": "P_FUEL_REMAINING_IS",
+      "right": "N_KG_051",
+      "transition": "gap",
+      "level_jump_db": 19.93,
+      "pitch_jump_semitones": null,
+      "flags": [
+        "loudness changes by +19.9 dB across the join"
+      ],
+      "verdict": "review"
+    }
+  ],
+  "clip_flags": {},
+  "needs_review": true,
+  "preview_values": true,
+  "audio_file": "PIT_002__GAP_BEHIND_gap=0.8__FUEL_REMAINING_fuel=51.mp3"
+}

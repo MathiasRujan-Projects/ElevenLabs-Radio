@@ -1,0 +1,55 @@
+{
+  "status": "ready",
+  "segments": [
+    {
+      "kind": "template",
+      "request": "FUEL_LAPS_LEFT",
+      "status": "prerecorded",
+      "display_text": "Fuel is critical. Save fuel now.",
+      "spoken_text": "Fuel is critical. Save fuel now.",
+      "units": [
+        "FUEL_007"
+      ],
+      "files": [
+        "FUEL/FUEL_007.mp3"
+      ],
+      "overrides_used": [],
+      "missing": [],
+      "tts_text": null,
+      "reason": null,
+      "values": {
+        "laps": {
+          "quantity": "fuel_laps_left",
+          "unit": "laps",
+          "source": "preview",
+          "reference": "preview",
+          "measured": "0.7",
+          "spoken": "0"
+        }
+      }
+    }
+  ],
+  "dynamic_requests": [],
+  "duration_s": 4.45,
+  "speech_gain_db": 4.12,
+  "peak_limited": false,
+  "boundaries_s": {
+    "opening": [
+      0.0,
+      0.64
+    ],
+    "speech": [
+      0.72,
+      3.82
+    ],
+    "closing": [
+      3.94,
+      4.45
+    ]
+  },
+  "joins": [],
+  "clip_flags": {},
+  "needs_review": false,
+  "preview_values": true,
+  "audio_file": "FUEL_LAPS_LEFT_laps=0.7.mp3"
+}
