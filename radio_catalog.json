@@ -1,0 +1,879 @@
+{
+  "project": "f1-26-race-engineer-radio",
+  "role": "You are the race engineer radio planner. You choose which recorded lines to play. You do not write a spoken script and you do not pick individual number clips.",
+  "rules": [
+    "Choose only ids from messages and templates. Never name a fragment file or a raw number clip.",
+    "Never invent a measurement. Template slots must name a field that is present in the ML snapshot.",
+    "Never mention kilograms. Fuel is spoken in laps via FUEL_LAPS_LEFT or FUEL_MARGIN.",
+    "If the snapshot has no value for the question, play COMMS_008.",
+    "Play a standby line first when the answer will take time: COMMS_001, COMMS_003 or COMMS_004.",
+    "Urgent pit, flag and damage lines (priority 5) should come from race rules, not from a delayed GPT answer.",
+    "Return JSON only: {\"plan\": [{\"message\": \"COMMS_004\"}, {\"template\": \"FUEL_LAPS_LEFT\", \"from\": {\"laps\": \"fuel_laps_left\"}}]}."
+  ],
+  "standby": [
+    "COMMS_001",
+    "COMMS_003",
+    "COMMS_004"
+  ],
+  "no_data": "COMMS_008",
+  "urgent": [
+    "START_005",
+    "PIT_001",
+    "PIT_002",
+    "PIT_003",
+    "PIT_004",
+    "TYRE_008",
+    "FUEL_007",
+    "FLAG_001",
+    "FLAG_002",
+    "FLAG_003",
+    "FLAG_004",
+    "FLAG_006",
+    "CAR_005"
+  ],
+  "messages": [
+    {
+      "id": "START_001",
+      "category": "START",
+      "text": "Radio check. Can you hear me?",
+      "priority": 1
+    },
+    {
+      "id": "START_002",
+      "category": "START",
+      "text": "We are ready. Focus on the start.",
+      "priority": 2
+    },
+    {
+      "id": "START_003",
+      "category": "START",
+      "text": "Formation lap. Bring the tyres up to temperature.",
+      "priority": 3
+    },
+    {
+      "id": "START_004",
+      "category": "START",
+      "text": "Launch procedure as planned.",
+      "priority": 4
+    },
+    {
+      "id": "START_005",
+      "category": "START",
+      "text": "Lights out. Execute the launch.",
+      "priority": 5
+    },
+    {
+      "id": "START_006",
+      "category": "START",
+      "text": "Good start. Keep it clean.",
+      "priority": 2
+    },
+    {
+      "id": "START_007",
+      "category": "START",
+      "text": "Settle into the rhythm.",
+      "priority": 2
+    },
+    {
+      "id": "START_008",
+      "category": "START",
+      "text": "First lap complete. Hold this pace.",
+      "priority": 2
+    },
+    {
+      "id": "RACE_001",
+      "category": "RACE",
+      "text": "Pace is good. Maintain it.",
+      "priority": 2
+    },
+    {
+      "id": "RACE_002",
+      "category": "RACE",
+      "text": "That lap was tidy. Continue.",
+      "priority": 2
+    },
+    {
+      "id": "RACE_003",
+      "category": "RACE",
+      "text": "The car is stable. Continue.",
+      "priority": 2
+    },
+    {
+      "id": "RACE_004",
+      "category": "RACE",
+      "text": "We are on target. Maintain this pace.",
+      "priority": 3
+    },
+    {
+      "id": "RACE_005",
+      "category": "RACE",
+      "text": "Keep it tidy.",
+      "priority": 2
+    },
+    {
+      "id": "RACE_006",
+      "category": "RACE",
+      "text": "No unnecessary risks.",
+      "priority": 3
+    },
+    {
+      "id": "RACE_007",
+      "category": "RACE",
+      "text": "The race is under control.",
+      "priority": 2
+    },
+    {
+      "id": "RACE_008",
+      "category": "RACE",
+      "text": "Final lap. No extra risk.",
+      "priority": 4
+    },
+    {
+      "id": "PIT_001",
+      "category": "PIT",
+      "text": "Box, box.",
+      "priority": 5
+    },
+    {
+      "id": "PIT_002",
+      "category": "PIT",
+      "text": "Box this lap. Box, box.",
+      "priority": 5
+    },
+    {
+      "id": "PIT_003",
+      "category": "PIT",
+      "text": "Stay out. Stay out.",
+      "priority": 5
+    },
+    {
+      "id": "PIT_004",
+      "category": "PIT",
+      "text": "Cancel the stop. Stay out.",
+      "priority": 5
+    },
+    {
+      "id": "PIT_005",
+      "category": "PIT",
+      "text": "Pit window is open.",
+      "priority": 3
+    },
+    {
+      "id": "PIT_006",
+      "category": "PIT",
+      "text": "Pit window is closing. Be ready.",
+      "priority": 4
+    },
+    {
+      "id": "PIT_007",
+      "category": "PIT",
+      "text": "Watch your speed on pit entry.",
+      "priority": 4
+    },
+    {
+      "id": "PIT_008",
+      "category": "PIT",
+      "text": "Pit stop complete. Resume the rhythm.",
+      "priority": 2
+    },
+    {
+      "id": "STRAT_001",
+      "category": "STRAT",
+      "text": "We are staying on plan A.",
+      "priority": 3
+    },
+    {
+      "id": "STRAT_002",
+      "category": "STRAT",
+      "text": "Switching to plan B.",
+      "priority": 4
+    },
+    {
+      "id": "STRAT_003",
+      "category": "STRAT",
+      "text": "We are extending this stint.",
+      "priority": 3
+    },
+    {
+      "id": "STRAT_004",
+      "category": "STRAT",
+      "text": "An earlier stop is being considered.",
+      "priority": 3
+    },
+    {
+      "id": "STRAT_005",
+      "category": "STRAT",
+      "text": "Undercut opportunity. Stand by.",
+      "priority": 4
+    },
+    {
+      "id": "STRAT_006",
+      "category": "STRAT",
+      "text": "We are covering the car behind.",
+      "priority": 4
+    },
+    {
+      "id": "STRAT_007",
+      "category": "STRAT",
+      "text": "The overcut is available.",
+      "priority": 3
+    },
+    {
+      "id": "STRAT_008",
+      "category": "STRAT",
+      "text": "Strategy is under review. Stand by.",
+      "priority": 3
+    },
+    {
+      "id": "TYRE_001",
+      "category": "TYRE",
+      "text": "Tyres are in good condition.",
+      "priority": 2
+    },
+    {
+      "id": "TYRE_002",
+      "category": "TYRE",
+      "text": "Tyre degradation is as expected.",
+      "priority": 2
+    },
+    {
+      "id": "TYRE_003",
+      "category": "TYRE",
+      "text": "Tyre degradation is higher than expected.",
+      "priority": 4
+    },
+    {
+      "id": "TYRE_004",
+      "category": "TYRE",
+      "text": "Tyre wear is lower than expected.",
+      "priority": 2
+    },
+    {
+      "id": "TYRE_005",
+      "category": "TYRE",
+      "text": "Look after the front tyres.",
+      "priority": 4
+    },
+    {
+      "id": "TYRE_006",
+      "category": "TYRE",
+      "text": "Look after the rear tyres.",
+      "priority": 4
+    },
+    {
+      "id": "TYRE_007",
+      "category": "TYRE",
+      "text": "Protect these tyres.",
+      "priority": 4
+    },
+    {
+      "id": "TYRE_008",
+      "category": "TYRE",
+      "text": "Tyre life is critical. We need to stop.",
+      "priority": 5
+    },
+    {
+      "id": "TEMP_001",
+      "category": "TEMP",
+      "text": "Tyre temperatures are in the window.",
+      "priority": 2
+    },
+    {
+      "id": "TEMP_002",
+      "category": "TEMP",
+      "text": "Front temperatures are climbing.",
+      "priority": 3
+    },
+    {
+      "id": "TEMP_003",
+      "category": "TEMP",
+      "text": "Rear temperatures are climbing.",
+      "priority": 3
+    },
+    {
+      "id": "TEMP_004",
+      "category": "TEMP",
+      "text": "Cool the tyres.",
+      "priority": 4
+    },
+    {
+      "id": "TEMP_005",
+      "category": "TEMP",
+      "text": "Temperatures are under control.",
+      "priority": 2
+    },
+    {
+      "id": "TEMP_006",
+      "category": "TEMP",
+      "text": "Front grip is limited.",
+      "priority": 3
+    },
+    {
+      "id": "TEMP_007",
+      "category": "TEMP",
+      "text": "Rear traction is limited.",
+      "priority": 3
+    },
+    {
+      "id": "TEMP_008",
+      "category": "TEMP",
+      "text": "Grip is recovering. Maintain the pace.",
+      "priority": 2
+    },
+    {
+      "id": "FUEL_001",
+      "category": "FUEL",
+      "text": "Fuel level is sufficient.",
+      "priority": 2
+    },
+    {
+      "id": "FUEL_002",
+      "category": "FUEL",
+      "text": "Fuel consumption is on target.",
+      "priority": 2
+    },
+    {
+      "id": "FUEL_003",
+      "category": "FUEL",
+      "text": "Fuel use is above the plan.",
+      "priority": 3
+    },
+    {
+      "id": "FUEL_004",
+      "category": "FUEL",
+      "text": "Fuel saving now.",
+      "priority": 4
+    },
+    {
+      "id": "FUEL_005",
+      "category": "FUEL",
+      "text": "Lift and coast where possible.",
+      "priority": 4
+    },
+    {
+      "id": "FUEL_006",
+      "category": "FUEL",
+      "text": "The fuel margin is recovering.",
+      "priority": 2
+    },
+    {
+      "id": "FUEL_007",
+      "category": "FUEL",
+      "text": "Fuel is critical. Save fuel now.",
+      "priority": 5
+    },
+    {
+      "id": "FUEL_008",
+      "category": "FUEL",
+      "text": "Fuel target met. Normal pace.",
+      "priority": 2
+    },
+    {
+      "id": "PACE_001",
+      "category": "PACE",
+      "text": "Push now.",
+      "priority": 4
+    },
+    {
+      "id": "PACE_002",
+      "category": "PACE",
+      "text": "More pace is required.",
+      "priority": 3
+    },
+    {
+      "id": "PACE_003",
+      "category": "PACE",
+      "text": "Pace is consistent. Maintain it.",
+      "priority": 2
+    },
+    {
+      "id": "PACE_004",
+      "category": "PACE",
+      "text": "Manage the gap. No extra push.",
+      "priority": 3
+    },
+    {
+      "id": "PACE_005",
+      "category": "PACE",
+      "text": "Keep the laps clean.",
+      "priority": 3
+    },
+    {
+      "id": "PACE_006",
+      "category": "PACE",
+      "text": "Pace is improving. Maintain it.",
+      "priority": 2
+    },
+    {
+      "id": "PACE_007",
+      "category": "PACE",
+      "text": "The pace can be managed.",
+      "priority": 3
+    },
+    {
+      "id": "PACE_008",
+      "category": "PACE",
+      "text": "Push now. Maximum pace.",
+      "priority": 4
+    },
+    {
+      "id": "TRAFFIC_001",
+      "category": "TRAFFIC",
+      "text": "Car ahead is within range.",
+      "priority": 3
+    },
+    {
+      "id": "TRAFFIC_002",
+      "category": "TRAFFIC",
+      "text": "The gap ahead is closing.",
+      "priority": 3
+    },
+    {
+      "id": "TRAFFIC_003",
+      "category": "TRAFFIC",
+      "text": "The car behind is gaining.",
+      "priority": 3
+    },
+    {
+      "id": "TRAFFIC_004",
+      "category": "TRAFFIC",
+      "text": "Defend your position.",
+      "priority": 4
+    },
+    {
+      "id": "TRAFFIC_005",
+      "category": "TRAFFIC",
+      "text": "Use the exit to set up the overtake.",
+      "priority": 3
+    },
+    {
+      "id": "TRAFFIC_006",
+      "category": "TRAFFIC",
+      "text": "Good overtake. Well done.",
+      "priority": 2
+    },
+    {
+      "id": "TRAFFIC_007",
+      "category": "TRAFFIC",
+      "text": "Traffic is costing time.",
+      "priority": 3
+    },
+    {
+      "id": "TRAFFIC_008",
+      "category": "TRAFFIC",
+      "text": "Stay close. An opportunity may come.",
+      "priority": 3
+    },
+    {
+      "id": "FLAG_001",
+      "category": "FLAG",
+      "text": "Yellow flags. Be careful.",
+      "priority": 5
+    },
+    {
+      "id": "FLAG_002",
+      "category": "FLAG",
+      "text": "Safety car deployed. Safety car.",
+      "priority": 5
+    },
+    {
+      "id": "FLAG_003",
+      "category": "FLAG",
+      "text": "Virtual safety car. Reduce your pace.",
+      "priority": 5
+    },
+    {
+      "id": "FLAG_004",
+      "category": "FLAG",
+      "text": "Safety car ending. Prepare for the restart.",
+      "priority": 5
+    },
+    {
+      "id": "FLAG_005",
+      "category": "FLAG",
+      "text": "Green flag. Racing has resumed.",
+      "priority": 4
+    },
+    {
+      "id": "FLAG_006",
+      "category": "FLAG",
+      "text": "Red flag. Session stopped.",
+      "priority": 5
+    },
+    {
+      "id": "FLAG_007",
+      "category": "FLAG",
+      "text": "Race control has issued a penalty.",
+      "priority": 4
+    },
+    {
+      "id": "FLAG_008",
+      "category": "FLAG",
+      "text": "Chequered flag. The race is complete.",
+      "priority": 2
+    },
+    {
+      "id": "CAR_001",
+      "category": "CAR",
+      "text": "Car damage detected. We are assessing it.",
+      "priority": 4
+    },
+    {
+      "id": "CAR_002",
+      "category": "CAR",
+      "text": "Front wing damage confirmed.",
+      "priority": 4
+    },
+    {
+      "id": "CAR_003",
+      "category": "CAR",
+      "text": "Rear wing damage detected.",
+      "priority": 4
+    },
+    {
+      "id": "CAR_004",
+      "category": "CAR",
+      "text": "The damage is costing performance.",
+      "priority": 4
+    },
+    {
+      "id": "CAR_005",
+      "category": "CAR",
+      "text": "Significant damage. Box, box.",
+      "priority": 5
+    },
+    {
+      "id": "CAR_006",
+      "category": "CAR",
+      "text": "Car temperatures are too high.",
+      "priority": 4
+    },
+    {
+      "id": "CAR_007",
+      "category": "CAR",
+      "text": "Technical issue detected. Stand by.",
+      "priority": 4
+    },
+    {
+      "id": "CAR_008",
+      "category": "CAR",
+      "text": "The car is stable again.",
+      "priority": 2
+    },
+    {
+      "id": "COMMS_001",
+      "category": "COMMS",
+      "text": "Copy that.",
+      "priority": 1
+    },
+    {
+      "id": "COMMS_002",
+      "category": "COMMS",
+      "text": "Understood.",
+      "priority": 1
+    },
+    {
+      "id": "COMMS_003",
+      "category": "COMMS",
+      "text": "Stand by.",
+      "priority": 1
+    },
+    {
+      "id": "COMMS_004",
+      "category": "COMMS",
+      "text": "We are checking.",
+      "priority": 1
+    },
+    {
+      "id": "COMMS_005",
+      "category": "COMMS",
+      "text": "We will update you.",
+      "priority": 1
+    },
+    {
+      "id": "COMMS_006",
+      "category": "COMMS",
+      "text": "Negative. Stay on the current plan.",
+      "priority": 3
+    },
+    {
+      "id": "COMMS_007",
+      "category": "COMMS",
+      "text": "Confirmed.",
+      "priority": 1
+    },
+    {
+      "id": "COMMS_008",
+      "category": "COMMS",
+      "text": "No reliable data on that yet.",
+      "priority": 2
+    }
+  ],
+  "templates": [
+    {
+      "id": "GAP_AHEAD",
+      "says": "Gap to the car ahead.",
+      "example": {
+        "display": "Gap ahead is 2.4 seconds.",
+        "spoken": "Gap ahead is two point four seconds.",
+        "values": {
+          "gap": 2.4
+        }
+      },
+      "note": null,
+      "slots": [
+        {
+          "name": "gap",
+          "from": "gap_ahead",
+          "unit": "s",
+          "minimum": "0",
+          "maximum": "600",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "GAP_BEHIND",
+      "says": "Gap to the car behind.",
+      "example": {
+        "display": "Gap behind is 1.7 seconds.",
+        "spoken": "Gap behind is one point seven seconds.",
+        "values": {
+          "gap": 1.7
+        }
+      },
+      "note": null,
+      "slots": [
+        {
+          "name": "gap",
+          "from": "gap_behind",
+          "unit": "s",
+          "minimum": "0",
+          "maximum": "600",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "PACE_GAIN_RATE",
+      "says": "Time gained per lap on the reference car.",
+      "example": {
+        "display": "You're gaining three tenths per lap.",
+        "spoken": "You're gaining three tenths per lap.",
+        "values": {
+          "rate": 0.3
+        }
+      },
+      "note": null,
+      "slots": [
+        {
+          "name": "rate",
+          "from": "time_gained_per_lap",
+          "unit": "s/lap",
+          "minimum": "0",
+          "maximum": "5",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "PACE_LOSS_RATE",
+      "says": "Time lost per lap to the reference car.",
+      "example": null,
+      "note": null,
+      "slots": [
+        {
+          "name": "rate",
+          "from": "time_lost_per_lap",
+          "unit": "s/lap",
+          "minimum": "0",
+          "maximum": "5",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "GAINED_OVER_LAPS",
+      "says": "Time gained over a window of recent laps.",
+      "example": {
+        "display": "Over the last five laps, you've gained 3.5 seconds.",
+        "spoken": "Over the last five laps, you've gained three point five seconds.",
+        "values": {
+          "time": 3.5,
+          "laps": 5
+        }
+      },
+      "note": null,
+      "slots": [
+        {
+          "name": "time",
+          "from": "time_gained_over_window",
+          "unit": "s",
+          "minimum": "0",
+          "maximum": "600",
+          "integer": false
+        },
+        {
+          "name": "laps",
+          "from": "window_laps",
+          "unit": "laps",
+          "minimum": "2",
+          "maximum": "100",
+          "integer": true
+        }
+      ]
+    },
+    {
+      "id": "LOST_OVER_LAPS",
+      "says": "Time lost over a window of recent laps.",
+      "example": null,
+      "note": null,
+      "slots": [
+        {
+          "name": "time",
+          "from": "time_lost_over_window",
+          "unit": "s",
+          "minimum": "0",
+          "maximum": "600",
+          "integer": false
+        },
+        {
+          "name": "laps",
+          "from": "window_laps",
+          "unit": "laps",
+          "minimum": "2",
+          "maximum": "100",
+          "integer": true
+        }
+      ]
+    },
+    {
+      "id": "FUEL_LAPS_LEFT",
+      "says": "Laps the fuel in the tank lasts at the measured burn rate (strategy_sim fuel_laps_left).",
+      "example": {
+        "display": "We have fuel for 12 more laps.",
+        "spoken": "We have fuel for twelve more laps.",
+        "values": {
+          "laps": 12.8
+        }
+      },
+      "note": "Uses fuel_laps_left. Rounds down. Below one lap the engine plays FUEL_007 automatically.",
+      "slots": [
+        {
+          "name": "laps",
+          "from": "fuel_laps_left",
+          "unit": "laps",
+          "minimum": "0",
+          "maximum": "100",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "FUEL_MARGIN",
+      "says": "Fuel laps left minus race laps remaining (strategy_sim fuel_margin_laps).",
+      "example": {
+        "display": "Fuel margin is plus 0.3 laps.",
+        "spoken": "Fuel margin is plus zero point three laps.",
+        "values": {
+          "margin": 0.38
+        }
+      },
+      "note": "Uses fuel_margin_laps. Positive surplus, negative shortfall, near zero plays 'Fuel is right on target.'",
+      "slots": [
+        {
+          "name": "margin",
+          "from": "fuel_margin_laps",
+          "unit": "laps",
+          "minimum": "-50",
+          "maximum": "50",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "TYRE_WEAR",
+      "says": "Tyre wear percentage.",
+      "example": {
+        "display": "Tyre wear is 48 percent.",
+        "spoken": "Tyre wear is forty-eight percent.",
+        "values": {
+          "wear": 48
+        }
+      },
+      "note": "Uses tyre_wear as a whole percent 0-100.",
+      "slots": [
+        {
+          "name": "wear",
+          "from": "tyre_wear",
+          "unit": "percent",
+          "minimum": "0",
+          "maximum": "100",
+          "integer": false
+        }
+      ]
+    },
+    {
+      "id": "PIT_WINDOW_OPENS",
+      "says": "Lap on which the pit window opens.",
+      "example": {
+        "display": "Pit window opens on lap 23.",
+        "spoken": "Pit window opens on lap twenty-three.",
+        "values": {
+          "lap": 23
+        }
+      },
+      "note": "Uses pit_window_open_lap as a whole lap number.",
+      "slots": [
+        {
+          "name": "lap",
+          "from": "pit_window_open_lap",
+          "unit": "lap",
+          "minimum": "1",
+          "maximum": "200",
+          "integer": true
+        }
+      ]
+    },
+    {
+      "id": "LAPS_REMAINING",
+      "says": "Race laps remaining.",
+      "example": {
+        "display": "Five laps remaining.",
+        "spoken": "Five laps remaining.",
+        "values": {
+          "laps": 5
+        }
+      },
+      "note": "Uses laps_remaining as a whole number of race laps left.",
+      "slots": [
+        {
+          "name": "laps",
+          "from": "laps_remaining",
+          "unit": "laps",
+          "minimum": "1",
+          "maximum": "200",
+          "integer": true
+        }
+      ]
+    }
+  ],
+  "output": {
+    "plan": [
+      {
+        "message": "COMMS_004"
+      },
+      {
+        "template": "FUEL_LAPS_LEFT",
+        "from": {
+          "laps": "fuel_laps_left"
+        }
+      }
+    ]
+  },
+  "counts": {
+    "messages": 96,
+    "templates": 11,
+    "fragments_hidden": true
+  }
+}

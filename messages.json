@@ -1,0 +1,866 @@
+[
+  {
+    "id": "START_001",
+    "category": "START",
+    "text": "Radio check. Can you hear me?",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] Radio check. Can you hear me?",
+    "filename": "START/START_001.mp3",
+    "priority": 1
+  },
+  {
+    "id": "START_002",
+    "category": "START",
+    "text": "We are ready. Focus on the start.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] We are ready. Focus on the start.",
+    "filename": "START/START_002.mp3",
+    "priority": 2
+  },
+  {
+    "id": "START_003",
+    "category": "START",
+    "text": "Formation lap. Bring the tyres up to temperature.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Formation lap. Bring the tyres up to temperature.",
+    "filename": "START/START_003.mp3",
+    "priority": 3
+  },
+  {
+    "id": "START_004",
+    "category": "START",
+    "text": "Launch procedure as planned.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Launch procedure as planned.",
+    "filename": "START/START_004.mp3",
+    "priority": 4
+  },
+  {
+    "id": "START_005",
+    "category": "START",
+    "text": "Lights out. Execute the launch.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Lights out. Execute the launch.",
+    "filename": "START/START_005.mp3",
+    "priority": 5
+  },
+  {
+    "id": "START_006",
+    "category": "START",
+    "text": "Good start. Keep it clean.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Good start. Keep it clean.",
+    "filename": "START/START_006.mp3",
+    "priority": 2
+  },
+  {
+    "id": "START_007",
+    "category": "START",
+    "text": "Settle into the rhythm.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Settle into the rhythm.",
+    "filename": "START/START_007.mp3",
+    "priority": 2
+  },
+  {
+    "id": "START_008",
+    "category": "START",
+    "text": "First lap complete. Hold this pace.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] First lap complete. Hold this pace.",
+    "filename": "START/START_008.mp3",
+    "priority": 2
+  },
+  {
+    "id": "RACE_001",
+    "category": "RACE",
+    "text": "Pace is good. Maintain it.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Pace is good. Maintain it.",
+    "filename": "RACE/RACE_001.mp3",
+    "priority": 2
+  },
+  {
+    "id": "RACE_002",
+    "category": "RACE",
+    "text": "That lap was tidy. Continue.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] That lap was tidy. Continue.",
+    "filename": "RACE/RACE_002.mp3",
+    "priority": 2
+  },
+  {
+    "id": "RACE_003",
+    "category": "RACE",
+    "text": "The car is stable. Continue.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] The car is stable. Continue.",
+    "filename": "RACE/RACE_003.mp3",
+    "priority": 2
+  },
+  {
+    "id": "RACE_004",
+    "category": "RACE",
+    "text": "We are on target. Maintain this pace.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] We are on target. Maintain this pace.",
+    "filename": "RACE/RACE_004.mp3",
+    "priority": 3
+  },
+  {
+    "id": "RACE_005",
+    "category": "RACE",
+    "text": "Keep it tidy.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Keep it tidy.",
+    "filename": "RACE/RACE_005.mp3",
+    "priority": 2
+  },
+  {
+    "id": "RACE_006",
+    "category": "RACE",
+    "text": "No unnecessary risks.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] No unnecessary risks.",
+    "filename": "RACE/RACE_006.mp3",
+    "priority": 3
+  },
+  {
+    "id": "RACE_007",
+    "category": "RACE",
+    "text": "The race is under control.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] The race is under control.",
+    "filename": "RACE/RACE_007.mp3",
+    "priority": 2
+  },
+  {
+    "id": "RACE_008",
+    "category": "RACE",
+    "text": "Final lap. No extra risk.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Final lap. No extra risk.",
+    "filename": "RACE/RACE_008.mp3",
+    "priority": 4
+  },
+  {
+    "id": "PIT_001",
+    "category": "PIT",
+    "text": "Box, box.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Box, box.",
+    "filename": "PIT/PIT_001.mp3",
+    "priority": 5
+  },
+  {
+    "id": "PIT_002",
+    "category": "PIT",
+    "text": "Box this lap. Box, box.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Box this lap. Box, box.",
+    "filename": "PIT/PIT_002.mp3",
+    "priority": 5
+  },
+  {
+    "id": "PIT_003",
+    "category": "PIT",
+    "text": "Stay out. Stay out.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Stay out. Stay out.",
+    "filename": "PIT/PIT_003.mp3",
+    "priority": 5
+  },
+  {
+    "id": "PIT_004",
+    "category": "PIT",
+    "text": "Cancel the stop. Stay out.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Cancel the stop. Stay out.",
+    "filename": "PIT/PIT_004.mp3",
+    "priority": 5
+  },
+  {
+    "id": "PIT_005",
+    "category": "PIT",
+    "text": "Pit window is open.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Pit window is open.",
+    "filename": "PIT/PIT_005.mp3",
+    "priority": 3
+  },
+  {
+    "id": "PIT_006",
+    "category": "PIT",
+    "text": "Pit window is closing. Be ready.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Pit window is closing. Be ready.",
+    "filename": "PIT/PIT_006.mp3",
+    "priority": 4
+  },
+  {
+    "id": "PIT_007",
+    "category": "PIT",
+    "text": "Watch your speed on pit entry.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Watch your speed on pit entry.",
+    "filename": "PIT/PIT_007.mp3",
+    "priority": 4
+  },
+  {
+    "id": "PIT_008",
+    "category": "PIT",
+    "text": "Pit stop complete. Resume the rhythm.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Pit stop complete. Resume the rhythm.",
+    "filename": "PIT/PIT_008.mp3",
+    "priority": 2
+  },
+  {
+    "id": "STRAT_001",
+    "category": "STRAT",
+    "text": "We are staying on plan A.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] We are staying on plan A.",
+    "filename": "STRAT/STRAT_001.mp3",
+    "priority": 3
+  },
+  {
+    "id": "STRAT_002",
+    "category": "STRAT",
+    "text": "Switching to plan B.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Switching to plan B.",
+    "filename": "STRAT/STRAT_002.mp3",
+    "priority": 4
+  },
+  {
+    "id": "STRAT_003",
+    "category": "STRAT",
+    "text": "We are extending this stint.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] We are extending this stint.",
+    "filename": "STRAT/STRAT_003.mp3",
+    "priority": 3
+  },
+  {
+    "id": "STRAT_004",
+    "category": "STRAT",
+    "text": "An earlier stop is being considered.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] An earlier stop is being considered.",
+    "filename": "STRAT/STRAT_004.mp3",
+    "priority": 3
+  },
+  {
+    "id": "STRAT_005",
+    "category": "STRAT",
+    "text": "Undercut opportunity. Stand by.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Undercut opportunity. Stand by.",
+    "filename": "STRAT/STRAT_005.mp3",
+    "priority": 4
+  },
+  {
+    "id": "STRAT_006",
+    "category": "STRAT",
+    "text": "We are covering the car behind.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] We are covering the car behind.",
+    "filename": "STRAT/STRAT_006.mp3",
+    "priority": 4
+  },
+  {
+    "id": "STRAT_007",
+    "category": "STRAT",
+    "text": "The overcut is available.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] The overcut is available.",
+    "filename": "STRAT/STRAT_007.mp3",
+    "priority": 3
+  },
+  {
+    "id": "STRAT_008",
+    "category": "STRAT",
+    "text": "Strategy is under review. Stand by.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Strategy is under review. Stand by.",
+    "filename": "STRAT/STRAT_008.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TYRE_001",
+    "category": "TYRE",
+    "text": "Tyres are in good condition.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Tyres are in good condition.",
+    "filename": "TYRE/TYRE_001.mp3",
+    "priority": 2
+  },
+  {
+    "id": "TYRE_002",
+    "category": "TYRE",
+    "text": "Tyre degradation is as expected.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Tyre degradation is as expected.",
+    "filename": "TYRE/TYRE_002.mp3",
+    "priority": 2
+  },
+  {
+    "id": "TYRE_003",
+    "category": "TYRE",
+    "text": "Tyre degradation is higher than expected.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Tyre degradation is higher than expected.",
+    "filename": "TYRE/TYRE_003.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TYRE_004",
+    "category": "TYRE",
+    "text": "Tyre wear is lower than expected.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Tyre wear is lower than expected.",
+    "filename": "TYRE/TYRE_004.mp3",
+    "priority": 2
+  },
+  {
+    "id": "TYRE_005",
+    "category": "TYRE",
+    "text": "Look after the front tyres.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Look after the front tyres.",
+    "filename": "TYRE/TYRE_005.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TYRE_006",
+    "category": "TYRE",
+    "text": "Look after the rear tyres.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Look after the rear tyres.",
+    "filename": "TYRE/TYRE_006.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TYRE_007",
+    "category": "TYRE",
+    "text": "Protect these tyres.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Protect these tyres.",
+    "filename": "TYRE/TYRE_007.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TYRE_008",
+    "category": "TYRE",
+    "text": "Tyre life is critical. We need to stop.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Tyre life is critical. We need to stop.",
+    "filename": "TYRE/TYRE_008.mp3",
+    "priority": 5
+  },
+  {
+    "id": "TEMP_001",
+    "category": "TEMP",
+    "text": "Tyre temperatures are in the window.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Tyre temperatures are in the window.",
+    "filename": "TEMP/TEMP_001.mp3",
+    "priority": 2
+  },
+  {
+    "id": "TEMP_002",
+    "category": "TEMP",
+    "text": "Front temperatures are climbing.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Front temperatures are climbing.",
+    "filename": "TEMP/TEMP_002.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TEMP_003",
+    "category": "TEMP",
+    "text": "Rear temperatures are climbing.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Rear temperatures are climbing.",
+    "filename": "TEMP/TEMP_003.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TEMP_004",
+    "category": "TEMP",
+    "text": "Cool the tyres.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Cool the tyres.",
+    "filename": "TEMP/TEMP_004.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TEMP_005",
+    "category": "TEMP",
+    "text": "Temperatures are under control.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Temperatures are under control.",
+    "filename": "TEMP/TEMP_005.mp3",
+    "priority": 2
+  },
+  {
+    "id": "TEMP_006",
+    "category": "TEMP",
+    "text": "Front grip is limited.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Front grip is limited.",
+    "filename": "TEMP/TEMP_006.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TEMP_007",
+    "category": "TEMP",
+    "text": "Rear traction is limited.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Rear traction is limited.",
+    "filename": "TEMP/TEMP_007.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TEMP_008",
+    "category": "TEMP",
+    "text": "Grip is recovering. Maintain the pace.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Grip is recovering. Maintain the pace.",
+    "filename": "TEMP/TEMP_008.mp3",
+    "priority": 2
+  },
+  {
+    "id": "FUEL_001",
+    "category": "FUEL",
+    "text": "Fuel level is sufficient.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Fuel level is sufficient.",
+    "filename": "FUEL/FUEL_001.mp3",
+    "priority": 2
+  },
+  {
+    "id": "FUEL_002",
+    "category": "FUEL",
+    "text": "Fuel consumption is on target.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Fuel consumption is on target.",
+    "filename": "FUEL/FUEL_002.mp3",
+    "priority": 2
+  },
+  {
+    "id": "FUEL_003",
+    "category": "FUEL",
+    "text": "Fuel use is above the plan.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Fuel use is above the plan.",
+    "filename": "FUEL/FUEL_003.mp3",
+    "priority": 3
+  },
+  {
+    "id": "FUEL_004",
+    "category": "FUEL",
+    "text": "Fuel saving now.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Fuel saving now.",
+    "filename": "FUEL/FUEL_004.mp3",
+    "priority": 4
+  },
+  {
+    "id": "FUEL_005",
+    "category": "FUEL",
+    "text": "Lift and coast where possible.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Lift and coast where possible.",
+    "filename": "FUEL/FUEL_005.mp3",
+    "priority": 4
+  },
+  {
+    "id": "FUEL_006",
+    "category": "FUEL",
+    "text": "The fuel margin is recovering.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] The fuel margin is recovering.",
+    "filename": "FUEL/FUEL_006.mp3",
+    "priority": 2
+  },
+  {
+    "id": "FUEL_007",
+    "category": "FUEL",
+    "text": "Fuel is critical. Save fuel now.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Fuel is critical. Save fuel now.",
+    "filename": "FUEL/FUEL_007.mp3",
+    "priority": 5
+  },
+  {
+    "id": "FUEL_008",
+    "category": "FUEL",
+    "text": "Fuel target met. Normal pace.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Fuel target met. Normal pace.",
+    "filename": "FUEL/FUEL_008.mp3",
+    "priority": 2
+  },
+  {
+    "id": "PACE_001",
+    "category": "PACE",
+    "text": "Push now.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Push now.",
+    "filename": "PACE/PACE_001.mp3",
+    "priority": 4
+  },
+  {
+    "id": "PACE_002",
+    "category": "PACE",
+    "text": "More pace is required.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] More pace is required.",
+    "filename": "PACE/PACE_002.mp3",
+    "priority": 3
+  },
+  {
+    "id": "PACE_003",
+    "category": "PACE",
+    "text": "Pace is consistent. Maintain it.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Pace is consistent. Maintain it.",
+    "filename": "PACE/PACE_003.mp3",
+    "priority": 2
+  },
+  {
+    "id": "PACE_004",
+    "category": "PACE",
+    "text": "Manage the gap. No extra push.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Manage the gap. No extra push.",
+    "filename": "PACE/PACE_004.mp3",
+    "priority": 3
+  },
+  {
+    "id": "PACE_005",
+    "category": "PACE",
+    "text": "Keep the laps clean.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Keep the laps clean.",
+    "filename": "PACE/PACE_005.mp3",
+    "priority": 3
+  },
+  {
+    "id": "PACE_006",
+    "category": "PACE",
+    "text": "Pace is improving. Maintain it.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Pace is improving. Maintain it.",
+    "filename": "PACE/PACE_006.mp3",
+    "priority": 2
+  },
+  {
+    "id": "PACE_007",
+    "category": "PACE",
+    "text": "The pace can be managed.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] The pace can be managed.",
+    "filename": "PACE/PACE_007.mp3",
+    "priority": 3
+  },
+  {
+    "id": "PACE_008",
+    "category": "PACE",
+    "text": "Push now. Maximum pace.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Push now. Maximum pace.",
+    "filename": "PACE/PACE_008.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TRAFFIC_001",
+    "category": "TRAFFIC",
+    "text": "Car ahead is within range.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Car ahead is within range.",
+    "filename": "TRAFFIC/TRAFFIC_001.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TRAFFIC_002",
+    "category": "TRAFFIC",
+    "text": "The gap ahead is closing.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] The gap ahead is closing.",
+    "filename": "TRAFFIC/TRAFFIC_002.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TRAFFIC_003",
+    "category": "TRAFFIC",
+    "text": "The car behind is gaining.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] The car behind is gaining.",
+    "filename": "TRAFFIC/TRAFFIC_003.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TRAFFIC_004",
+    "category": "TRAFFIC",
+    "text": "Defend your position.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Defend your position.",
+    "filename": "TRAFFIC/TRAFFIC_004.mp3",
+    "priority": 4
+  },
+  {
+    "id": "TRAFFIC_005",
+    "category": "TRAFFIC",
+    "text": "Use the exit to set up the overtake.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Use the exit to set up the overtake.",
+    "filename": "TRAFFIC/TRAFFIC_005.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TRAFFIC_006",
+    "category": "TRAFFIC",
+    "text": "Good overtake. Well done.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Good overtake. Well done.",
+    "filename": "TRAFFIC/TRAFFIC_006.mp3",
+    "priority": 2
+  },
+  {
+    "id": "TRAFFIC_007",
+    "category": "TRAFFIC",
+    "text": "Traffic is costing time.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Traffic is costing time.",
+    "filename": "TRAFFIC/TRAFFIC_007.mp3",
+    "priority": 3
+  },
+  {
+    "id": "TRAFFIC_008",
+    "category": "TRAFFIC",
+    "text": "Stay close. An opportunity may come.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Stay close. An opportunity may come.",
+    "filename": "TRAFFIC/TRAFFIC_008.mp3",
+    "priority": 3
+  },
+  {
+    "id": "FLAG_001",
+    "category": "FLAG",
+    "text": "Yellow flags. Be careful.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Yellow flags. Be careful.",
+    "filename": "FLAG/FLAG_001.mp3",
+    "priority": 5
+  },
+  {
+    "id": "FLAG_002",
+    "category": "FLAG",
+    "text": "Safety car deployed. Safety car.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Safety car deployed. Safety car.",
+    "filename": "FLAG/FLAG_002.mp3",
+    "priority": 5
+  },
+  {
+    "id": "FLAG_003",
+    "category": "FLAG",
+    "text": "Virtual safety car. Reduce your pace.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Virtual safety car. Reduce your pace.",
+    "filename": "FLAG/FLAG_003.mp3",
+    "priority": 5
+  },
+  {
+    "id": "FLAG_004",
+    "category": "FLAG",
+    "text": "Safety car ending. Prepare for the restart.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Safety car ending. Prepare for the restart.",
+    "filename": "FLAG/FLAG_004.mp3",
+    "priority": 5
+  },
+  {
+    "id": "FLAG_005",
+    "category": "FLAG",
+    "text": "Green flag. Racing has resumed.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Green flag. Racing has resumed.",
+    "filename": "FLAG/FLAG_005.mp3",
+    "priority": 4
+  },
+  {
+    "id": "FLAG_006",
+    "category": "FLAG",
+    "text": "Red flag. Session stopped.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Red flag. Session stopped.",
+    "filename": "FLAG/FLAG_006.mp3",
+    "priority": 5
+  },
+  {
+    "id": "FLAG_007",
+    "category": "FLAG",
+    "text": "Race control has issued a penalty.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Race control has issued a penalty.",
+    "filename": "FLAG/FLAG_007.mp3",
+    "priority": 4
+  },
+  {
+    "id": "FLAG_008",
+    "category": "FLAG",
+    "text": "Chequered flag. The race is complete.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] Chequered flag. The race is complete.",
+    "filename": "FLAG/FLAG_008.mp3",
+    "priority": 2
+  },
+  {
+    "id": "CAR_001",
+    "category": "CAR",
+    "text": "Car damage detected. We are assessing it.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Car damage detected. We are assessing it.",
+    "filename": "CAR/CAR_001.mp3",
+    "priority": 4
+  },
+  {
+    "id": "CAR_002",
+    "category": "CAR",
+    "text": "Front wing damage confirmed.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Front wing damage confirmed.",
+    "filename": "CAR/CAR_002.mp3",
+    "priority": 4
+  },
+  {
+    "id": "CAR_003",
+    "category": "CAR",
+    "text": "Rear wing damage detected.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Rear wing damage detected.",
+    "filename": "CAR/CAR_003.mp3",
+    "priority": 4
+  },
+  {
+    "id": "CAR_004",
+    "category": "CAR",
+    "text": "The damage is costing performance.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] The damage is costing performance.",
+    "filename": "CAR/CAR_004.mp3",
+    "priority": 4
+  },
+  {
+    "id": "CAR_005",
+    "category": "CAR",
+    "text": "Significant damage. Box, box.",
+    "audio_tag": "[firm, decisive, controlled]",
+    "tts_text": "[firm, decisive, controlled] Significant damage. Box, box.",
+    "filename": "CAR/CAR_005.mp3",
+    "priority": 5
+  },
+  {
+    "id": "CAR_006",
+    "category": "CAR",
+    "text": "Car temperatures are too high.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Car temperatures are too high.",
+    "filename": "CAR/CAR_006.mp3",
+    "priority": 4
+  },
+  {
+    "id": "CAR_007",
+    "category": "CAR",
+    "text": "Technical issue detected. Stand by.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] Technical issue detected. Stand by.",
+    "filename": "CAR/CAR_007.mp3",
+    "priority": 4
+  },
+  {
+    "id": "CAR_008",
+    "category": "CAR",
+    "text": "The car is stable again.",
+    "audio_tag": "[calm, measured]",
+    "tts_text": "[calm, measured] The car is stable again.",
+    "filename": "CAR/CAR_008.mp3",
+    "priority": 2
+  },
+  {
+    "id": "COMMS_001",
+    "category": "COMMS",
+    "text": "Copy that.",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] Copy that.",
+    "filename": "COMMS/COMMS_001.mp3",
+    "priority": 1
+  },
+  {
+    "id": "COMMS_002",
+    "category": "COMMS",
+    "text": "Understood.",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] Understood.",
+    "filename": "COMMS/COMMS_002.mp3",
+    "priority": 1
+  },
+  {
+    "id": "COMMS_003",
+    "category": "COMMS",
+    "text": "Stand by.",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] Stand by.",
+    "filename": "COMMS/COMMS_003.mp3",
+    "priority": 1
+  },
+  {
+    "id": "COMMS_004",
+    "category": "COMMS",
+    "text": "We are checking.",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] We are checking.",
+    "filename": "COMMS/COMMS_004.mp3",
+    "priority": 1
+  },
+  {
+    "id": "COMMS_005",
+    "category": "COMMS",
+    "text": "We will update you.",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] We will update you.",
+    "filename": "COMMS/COMMS_005.mp3",
+    "priority": 1
+  },
+  {
+    "id": "COMMS_006",
+    "category": "COMMS",
+    "text": "Negative. Stay on the current plan.",
+    "audio_tag": "[firm, controlled]",
+    "tts_text": "[firm, controlled] Negative. Stay on the current plan.",
+    "filename": "COMMS/COMMS_006.mp3",
+    "priority": 3
+  },
+  {
+    "id": "COMMS_007",
+    "category": "COMMS",
+    "text": "Confirmed.",
+    "audio_tag": "[neutral, brief]",
+    "tts_text": "[neutral, brief] Confirmed.",
+    "filename": "COMMS/COMMS_007.mp3",
+    "priority": 1
+  },
+  {
+    "id": "COMMS_008",
+    "category": "COMMS",
+    "text": "No reliable data on that yet.",
+    "audio_tag": "[focused, concise]",
+    "tts_text": "[focused, concise] No reliable data on that yet.",
+    "filename": "COMMS/COMMS_008.mp3",
+    "priority": 2
+  }
+]
