@@ -1,10 +1,10 @@
 # F1 26 Race Engineer Radio
 
-Prerecorded radio for the [F1 26 AI Race Engineer](https://github.com/Tiaszz-03/BachelorProject_BE). This repository generates and stores the MP3s. It does not read telemetry, choose a pit call, or play audio during a race.
+Prerecorded radio for the [F1 26 AI Race Engineer](https://github.com/MathiasRujan-Projects/BachelorProject_BE). This repository generates and stores the MP3s. It does not read telemetry, choose a pit call, or play audio during a race.
 
 A clip is not an instruction until the backend has already decided to say it.
 
-[Backend](https://github.com/Tiaszz-03/BachelorProject_BE) · [Frontend](https://github.com/Tiaszz-03/BachelorProject_FE)
+[Backend](https://github.com/MathiasRujan-Projects/BachelorProject_BE) · [Frontend](https://github.com/MathiasRujan-Projects/BachelorProject_FE)
 
 ## Overview
 
@@ -165,5 +165,7 @@ The recordings are generated speech from an ElevenLabs voice for this academic p
 
 | Repository | What it holds |
 | --- | --- |
-| [BachelorProject_BE](https://github.com/Tiaszz-03/BachelorProject_BE) | Telemetry, the pit decision, and playback |
-| [BachelorProject_FE](https://github.com/Tiaszz-03/BachelorProject_FE) | The page that plays the rendered WAV |
+| [BachelorProject_BE](https://github.com/MathiasRujan-Projects/BachelorProject_BE) | Telemetry, the pit decision, and playback |
+| [BachelorProject_FE](https://github.com/MathiasRujan-Projects/BachelorProject_FE) | The page that plays the rendered WAV |
+
+This audio library accompanies the `v1.0.0-thesis` academic release (1 Dec 2026 feature freeze) of [`BachelorProject_BE`](https://github.com/MathiasRujan-Projects/BachelorProject_BE/releases/tag/v1.0.0-thesis) and [`BachelorProject_FE`](https://github.com/MathiasRujan-Projects/BachelorProject_FE/releases/tag/v1.0.0-thesis).
